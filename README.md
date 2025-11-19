@@ -1,16 +1,35 @@
-## Hi there 👋
+## Hi I'm Neenu 👋
 
-<!--
-**neenujoy-tech/neenujoy-tech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+### 💻 Aspiring IT & Data Professional  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I have 8+ years of experience in Application Integration, working with IBM MQ, IBM MFT, and IIB in enterprise environments.  
+I recently completed my Master's in IT and I'm building strong skills in:
+
+- Python Programming  
+- AI & Machine Learning (beginner level)  
+- Data Analytics  
+- Automation  
+- REST API Development  
+- Mobile App Development (Flutter + Django)
+
+### 🔧 Tech Stack
+- **Languages:** Python, SQL, JavaScript, Dart  
+- **Frameworks:** Django, Flutter  
+- **Integration Tools:** IBM MQ, IBM MFT, IBM Integration Bus (IIB)  
+- **Databases:** MySQL, MariaDB, SQLite  
+- **Tools:** Git, Docker, Postman  
+- **Cloud:** Basic knowledge of AWS
+
+### 🚀 What I'm Working On
+- A Meeting Coordination Mobile App (Capstone)  
+- A Data Science project predicting restaurant success  
+- Automation scripts for real-world IT tasks  
+- Integration demos using MQ-style message queues
+
+### 🎯 Career Goal
+To secure a role in IT Support, Application Integration Support, AI Support Engineer, Data Analyst, or Junior Machine Learning roles.
+
+### 📫 Connect with Me  
+- LinkedIn:https://www.linkedin.com/in/neenukutty-joy-2b6821105/
+- Email: neenukuttyj@gmail.com
